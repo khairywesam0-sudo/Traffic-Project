@@ -58,11 +58,5 @@ streamlit run app.py
 - **Video tab:** upload a dashcam clip; frames are processed one by one (you can skip frames for speed).
 - Sidebar: confidence threshold and inference size. A larger size (960 or 1280) helps with small, distant lights but is slower.
 
-## Limitations
-- Yellow lights are rare in the data (about 3% of boxes), so they are the hardest class to detect.
-- Very small or distant lights, night glare and heavy rain reduce accuracy.
-- The model is trained only on LISA (San Diego dashcams), so it does not generalize to other cameras or countries.
-- Overall accuracy is moderate (mAP@0.5:0.95 ≈ 0.28); the model is a learning project, not a safety system.
-
 ## Contributions
 See [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
