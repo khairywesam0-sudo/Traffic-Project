@@ -2,7 +2,7 @@
 
 Detects traffic lights in dashcam images and videos and classifies their visible state (**red / yellow / green**) using a fine-tuned YOLOv8 model, served through a Streamlit app.
 
-**Demo:** _add your Streamlit Community Cloud link here (if deployed)_
+**Demo:** _(https://traffic-project-lggfsbb5jrfrgjre3b4leq.streamlit.app/)_
 
 ## Dataset
 - **LISA Traffic Light Dataset** (Kaggle): https://www.kaggle.com/datasets/mbornoe/lisa-traffic-light-dataset
